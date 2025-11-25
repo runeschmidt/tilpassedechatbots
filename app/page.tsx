@@ -66,7 +66,7 @@ Undgå konceptet modulus (%) med mindre eleven efterspørger en meget svær opga
         temperature: 0.3,
         maxTokens: 4000,
       },
-      url: "https://kortlink.dk/2tknr",
+      url: "https://kortlink.dk/2tkuf",
     },
 
     // ChatGPT Chatbots
